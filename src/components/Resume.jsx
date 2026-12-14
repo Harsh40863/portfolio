@@ -3,13 +3,13 @@ import { FileText, Download, ExternalLink, CheckCircle2 } from 'lucide-react'
 
 const highlights = [
   'Final-Year CS at IIIT Nagpur (CGPA: 7.65)',
-  'HackIndia Global Finalist (Top 20 of 29,000+)',
-  'LeetCode 1863 (Knight) · CodeChef 1611 (3★)',
-  '1000+ DSA Problems Solved · 100+ Contests',
-  'summary.ai (RAG, FAISS MMR, DeepEval)',
-  'Harsh Bank of India (AWS EC2, LangGraph, MCP)',
-  'Dot-Slash Coding Club (Senior Core Member)',
-  'Available to Join Immediately',
+  'HackIndia Global Finalist (Top 20 / 0.07%)',
+  'LeetCode 1863 · CF 1241 · CC 1611 (3★)',
+  '1000+ Questions Solved · 100+ Contests',
+  'Harsh Bank (40+ Tests, Redis, AWS EC2)',
+  'Summary.AI (RAG, Think/Search/Explore, DeepEval)',
+  'Flash Code Event Head · Dot-Slash Core Member',
+  'Immediate Joiner · Open Anywhere',
 ]
 
 export default function Resume() {

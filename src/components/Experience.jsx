@@ -4,14 +4,14 @@ import { Trophy, Palette } from 'lucide-react'
 const experiences = [
   {
     Icon: Trophy,
-    period: 'Apr 2025 – Aug 2026',
+    period: 'April 2025 – Aug 2026',
     title: 'Global Finalist (Top 20) — HackIndia Hackathon',
-    subtitle: "India's Largest AI & Web3 Hackathon · 29,000+ Participants",
+    subtitle: "India's Biggest AI & Web3 Hackathon · Top 20 of 29,000+ (0.07%)",
     highlights: [
-      'Ranked in the Top 20 of 29,000+ participants nationwide in India’s largest AI and Web3 hackathon; presented live to the CEOs of SingularityNET and Mindcracker.',
-      'Engineered summary.ai — a multi-tenant Document Q&A app built on FastAPI, React, and MongoDB with JWT auth and multi-tenant document handling.',
-      'Implemented vector retrieval using FAISS with MMR and multi-query expansion, augmented with Tavily & BeautifulSoup live scraping, powered by Mistral AI and Google Gemini.',
-      'Measured quality with DeepEval and LangSmith (relevancy, faithfulness, toxicity, PII); tuned chunking and prompt engineering to elevate contextual relevancy from ~35% to 65% at 100% faithfulness.',
+      'Ranked in the Top 20 of 29,000+ participants (0.07%) nationwide in India’s biggest AI and Web3 hackathon; presented to CEOs of SingularityNET and Mindcracker.',
+      'Built Summary.AI — an Agentic document conversation application powered by FastAPI + React with JWT Authentication and MongoDB Database.',
+      'Implemented Think, Search, and Explore features powered by FAISS vector search, MMR, and multi-query retrieval, with Tavily and BeautifulSoup for web search/scraping and Mistral and Google Gemini LLMs.',
+      'Benchmarked RAG with DeepEval & LangSmith (relevancy, faithfulness, toxicity, PII); tuned chunking and prompts to lift Contextual Relevancy ~35% → ~65% with 100% Faithfulness.',
     ],
     accent: 'text-cyan-wire',
     border: 'border-l-cyan-wire',
@@ -19,10 +19,10 @@ const experiences = [
   {
     Icon: Palette,
     period: 'Hackathon',
-    title: '3rd Place — Rebranding Wars Hackathon',
+    title: '3rd Rank — Rebranding Wars Hackathon',
     subtitle: '6-Hour Hackathon · Rapid Ideation & Visual Identity Redesign',
     highlights: [
-      "Redesigned Zepto's visual identity in Figma within 6 hours, securing 3rd place overall.",
+      "Rebranded Zepto's visual identity using Figma in 6 hours, securing 3rd rank overall.",
       'Rebuilt the logo mark, color palette, typography hierarchy, and app interface grounded in rapid market research.',
       'Delivered a comprehensive brand pitch to an executive panel of judges.',
     ],

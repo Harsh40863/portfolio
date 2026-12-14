@@ -115,8 +115,8 @@ function RAGPipeline() {
 }
 
 const stats = [
-  { value: 'Top 20 / 29k+', label: 'HackIndia Global Finalist' },
-  { value: '1863 (Knight)', label: 'LeetCode rating' },
+  { value: 'Top 20 / 29k+', label: '0.07% · HackIndia Global Finalist' },
+  { value: '1863 (Knight)', label: 'LeetCode · CF 1241 · CC 3★' },
   { value: '1000+', label: 'DSA solved · 100+ contests' },
 ]
 
@@ -131,7 +131,7 @@ export default function Hero() {
         >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-signal-green/30 bg-signal-green/10 text-signal-green text-xs font-mono mb-4">
             <span className="w-2 h-2 rounded-full bg-signal-green animate-pulse" />
-            <span>Immediate Joiner · Available for 6-Month Internship</span>
+            <span>Immediate Joiner</span>
           </div>
 
           <span className="section-label">Full-Stack & GenAI Systems Developer</span>
@@ -145,8 +145,8 @@ export default function Hero() {
 
           <p className="font-body text-lg text-chalk-muted max-w-md mt-7 leading-relaxed">
             Final-year CS student at IIIT Nagpur building full-stack and GenAI systems
-            end to end: RAG pipelines, LangGraph agents, and containerized services deployed
-            on AWS.
+            end to end: resilient backends with Redis and MongoDB, RAG pipelines,
+            LangGraph agents, and containerized services on AWS EC2.
           </p>
 
           <div className="stat-grid mt-8">

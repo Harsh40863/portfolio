@@ -3,39 +3,45 @@ import { motion } from 'framer-motion'
 const layers = [
   {
     label: 'GenAI & Agents',
-    skills: ['RAG', 'LangChain', 'LangGraph', 'LangSmith', 'DeepEval', 'MCP', 'FAISS', 'ChromaDB'],
+    skills: ['LLMs', 'RAG', 'Agentic AI', 'LangChain', 'LangGraph', 'LangSmith', 'MCP', 'FAISS', 'ChromaDB'],
     borderColor: 'border-l-cyan-wire',
     labelColor: 'text-cyan-wire',
   },
   {
-    label: 'Backend & Data',
-    skills: ['FastAPI', 'Node.js', 'Express.js', 'REST APIs', 'JWT', 'Socket.IO', 'MongoDB', 'MySQL'],
+    label: 'Backend & APIs',
+    skills: ['Flask', 'FastAPI', 'Node.js', 'Express.js', 'REST APIs', 'JWT', 'Socket.IO'],
     borderColor: 'border-l-gold',
     labelColor: 'text-gold',
   },
   {
-    label: 'DevOps & Cloud',
-    skills: ['Docker', 'Docker Compose', 'GitHub Actions', 'AWS (EC2, IAM)', 'Nginx', 'Git', 'Postman'],
+    label: 'Databases',
+    skills: ['MongoDB', 'MySQL', 'Redis'],
     borderColor: 'border-l-cyan-wire',
     labelColor: 'text-cyan-wire',
+  },
+  {
+    label: 'Cloud & DevOps',
+    skills: ['AWS', 'Docker', 'Docker Compose', 'GitHub', 'Git', 'Postman'],
+    borderColor: 'border-l-gold',
+    labelColor: 'text-gold',
   },
   {
     label: 'Frontend',
     skills: ['React', 'Tailwind'],
-    borderColor: 'border-l-gold',
-    labelColor: 'text-gold',
-  },
-  {
-    label: 'Languages',
-    skills: ['C++', 'Python', 'JavaScript', 'Java', 'C', 'SQL'],
     borderColor: 'border-l-cyan-wire',
     labelColor: 'text-cyan-wire',
   },
   {
-    label: 'Core CS',
-    skills: ['Data Structures and Algorithms', 'OOP', 'Operating Systems', 'DBMS', 'Computer Networks'],
+    label: 'Languages',
+    skills: ['Python', 'JavaScript', 'SQL', 'C++', 'Java', 'C'],
     borderColor: 'border-l-gold',
     labelColor: 'text-gold',
+  },
+  {
+    label: 'Core CS',
+    skills: ['Data Structures & Algorithms', 'OOP', 'Operating Systems', 'DBMS', 'Computer Networks'],
+    borderColor: 'border-l-cyan-wire',
+    labelColor: 'text-cyan-wire',
   },
 ]
 

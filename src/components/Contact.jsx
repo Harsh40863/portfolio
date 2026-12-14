@@ -89,7 +89,7 @@ export default function Contact() {
       <p className="section-label">Contact</p>
       <h2 className="section-title">Let's connect</h2>
       <p className="section-subtitle">
-        Available to join immediately for 6-month internships and full-time roles. Open
+        Immediate joiner, available for internships and full-time roles. Open
         to collaborations, engineering opportunities, and conversations about GenAI
         and full-stack systems.
       </p>
@@ -107,7 +107,7 @@ export default function Contact() {
               <span>Immediate Joiner</span>
             </div>
             <p className="text-chalk text-sm">
-              Available to join immediately for <strong>6-month internships and engineering roles</strong>. Ready to relocate on-site anywhere or work remote.
+              <strong>Immediate joiner</strong> — available for internships and engineering roles. Ready to relocate on-site anywhere or work remote.
             </p>
           </div>
 

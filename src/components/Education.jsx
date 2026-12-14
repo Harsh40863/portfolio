@@ -3,16 +3,16 @@ import { GraduationCap, MapPin } from 'lucide-react'
 
 const education = {
   institution: 'Indian Institute of Information Technology (IIIT), Nagpur',
-  degree: 'B.Tech, Computer Science and Engineering',
+  degree: 'Bachelor of Technology in Computer Science and Engineering',
   status: 'Final-Year Undergraduate',
-  period: 'Aug 2023 – May 2027',
+  period: 'Aug 2023 – June 2027',
   cgpa: '7.65 / 10',
   location: 'Nagpur, India',
   coreSubjects: [
-    'Data Structures and Algorithms',
-    'Object-Oriented Programming',
+    'Data Structures & Algorithms',
+    'OOP',
     'Operating Systems',
-    'Database Management Systems (DBMS)',
+    'DBMS',
     'Computer Networks',
   ],
 }

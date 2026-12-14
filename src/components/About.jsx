@@ -5,19 +5,19 @@ const cards = [
   {
     Icon: Cpu,
     title: 'Systems Thinker',
-    body: 'At IIIT Nagpur, I design how data and agents flow. From multi-agent RAG pipelines and LangGraph workflows to idempotency-guaranteed double-entry ledgers and containerized services on AWS EC2, systems are engineered for scale and resilience before the first commit.',
+    body: 'At IIIT Nagpur, I design how data and agents flow. From Redis rate-limiting, JWT blacklists, and ClientSession rollback tests to LangGraph hybrid-memory agents and Docker Compose deployments on AWS EC2, systems are engineered for resilience before the first commit.',
     accent: 'text-cyan-wire',
   },
   {
     Icon: Zap,
     title: 'Competitive Edge',
-    body: 'LeetCode 1863 (Knight) · CodeChef 1611 (3★) · 1000+ problems solved and 100+ contests. Rigorous problem-solving across Data Structures, Algorithms, and System Design that translates into high-performance, bug-free engineering.',
+    body: 'LeetCode 1863 (Knight) · CodeChef 1611 (3★) · Codeforces 1241 (Pupil) · 1000+ problems solved and ~100+ contests. Rigorous problem-solving across Data Structures, Algorithms, and System Design that translates into high-performance engineering.',
     accent: 'text-gold',
   },
   {
     Icon: Rocket,
     title: "Ships, Doesn't Slide-Deck",
-    body: 'summary.ai (HackIndia Global Finalist, tuned to 65% relevancy at 100% faithfulness) and Harsh Bank of India (deployed to AWS EC2 with Docker Compose, Nginx, Grok API & MCP server). I turn complex architectures into production realities.',
+    body: 'Harsh Bank of India (40+ Jest/Supertest crash tests, Redis layer, LangGraph AI teller + MCP on AWS EC2) and Summary.AI (HackIndia Top 20 / 0.07%, Think/Search/Explore RAG lifted to ~65% relevancy at 100% faithfulness).',
     accent: 'text-cyan-wire',
   },
 ]

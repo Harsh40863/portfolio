@@ -2,24 +2,24 @@ import { motion } from 'framer-motion'
 import { Trophy, Award, Code, Users, Calendar, Medal } from 'lucide-react'
 
 const competitive = [
-  { platform: 'LeetCode', stat: '1863', detail: 'Knight · 100+ rated contests' },
-  { platform: 'CodeChef', stat: '1611', detail: '3★ (3 Star) rated coder' },
-  { platform: 'Problems Solved', stat: '1000+', detail: 'LeetCode, CodeChef, Codeforces, CSES' },
-  { platform: 'Contests', stat: '100+', detail: 'Rated algorithmic programming rounds' },
+  { platform: 'LeetCode', stat: '1863', detail: 'Knight · Algorithmic problem solving' },
+  { platform: 'CodeChef', stat: '1611', detail: '3 Star rated coder' },
+  { platform: 'Codeforces', stat: '1241', detail: 'Pupil · Rated rounds' },
+  { platform: 'Problem Solving', stat: '1000+', detail: 'Questions solved · ~100+ contests' },
 ]
 
 const leadership = [
   {
-    Icon: Award,
-    title: 'Dot-Slash Coding Club (Senior Core Member)',
-    detail:
-      'Selected among the top 10 coders in college; mentor juniors in Data Structures, Algorithms, and competitive programming.',
-  },
-  {
     Icon: Calendar,
     title: 'Flash Code (Event Head)',
     detail:
-      'Ran a coding contest with 500+ registrations and a team of 10 volunteers covering problem setting, logistics, and evaluation.',
+      'Organized a coding contest with 500+ registrations, coordinated a team of 10 volunteers across problem setting, logistics, and evaluation.',
+  },
+  {
+    Icon: Award,
+    title: 'Dot-Slash Coding Club (Core Member)',
+    detail:
+      'Selected among the top 10 college coders; contributed to mentoring junior students for Data Structures & Algorithms and Competitive Programming.',
   },
 ]
 
@@ -28,13 +28,13 @@ const milestones = [
     Icon: Trophy,
     title: 'HackIndia (Global Finalist)',
     detail:
-      'Top 20 of 29,000+ participants in India’s largest AI and Web3 hackathon; presented summary.ai to the CEOs of SingularityNET and Mindcracker.',
+      'India’s biggest AI and Web3 hackathon; Top 20 of 29,000+ (0.07%); presented to CEOs of SingularityNET and Mindcracker.',
   },
   {
     Icon: Medal,
-    title: 'Hackathon (3rd Place) — Rebranding Wars',
+    title: 'Hackathon (3rd Rank) — Rebranding Wars',
     detail:
-      'Redesigned Zepto’s visual identity in Figma within 6 hours; executive brand pitch and competitor analysis.',
+      'Rebranded Zepto’s visual identity using Figma in 6 hours.',
   },
 ]
 
